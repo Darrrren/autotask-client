@@ -8,7 +8,11 @@ use Spatie\DataTransferObject\DataTransferObject;
 
 /**
  * Represents BillingItem entities.
+ *
+ * Dynamic properties are allowed so that callers can attach their own
+ * calculated values to a billing item.
  */
+#[\AllowDynamicProperties]
 class BillingItemEntity extends DataTransferObject
 {
     public ?int $accountManagerWhenApprovedID;
